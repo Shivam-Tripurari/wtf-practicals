@@ -1,0 +1,102 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, white, green);
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+img {
+    display: block;
+    margin: auto;
+    width: 600px;
+    max-width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+header {
+    background-color: green;
+    text-align: center;
+    color: azure;
+    padding: 30px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+nav a {
+    text-decoration: none;
+    color: lightskyblue;
+    margin: 10px;
+}
+
+main {
+    width: 90%;
+    margin: auto;
+}
+
+.banner {
+    background-color: rgb(43, 219, 43);
+    text-align: center;
+    color: white;
+    padding: 30px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.banner h2 {
+    font-size: 20px;
+}
+
+/* Creating boxes for sections */
+
+[id="about us"],
+#products,
+#services,
+#contacts {
+    padding: 30px;
+    margin: 20px 0;
+    background-color: rgb(39, 219, 39);
+    border-radius: 8px;
+    text-align: center;
+    border: 2px solid black;
+    width: 100%;
+}
+
+/* Product boxes */
+
+article {
+    padding: 20px;
+    margin: 20px auto;
+    background-color: lightgreen;
+    border: 2px solid black;
+    border-radius: 8px;
+    width: 70%;
+}
+
+/* Services list */
+
+li {
+    list-style-type: none;
+    padding: 10px;
+}
+
+/* Footer */
+
+footer {
+    background-color: rgb(35, 121, 32);
+    text-align: center;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
